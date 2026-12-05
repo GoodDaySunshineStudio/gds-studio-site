@@ -684,3 +684,9 @@ html.js:not(.reduce-motion) .guide-mask {
 .footer-email:hover { color: var(--gold); }
 .about-contact a { white-space: nowrap; overflow-wrap: normal; }
 @media (max-width: 760px) { .about-contact a { font-size: 0.92rem; } }
+
+
+/* Private projects (draft only — not for deploy) */
+.private-projects .card p:last-of-type {
+  margin-bottom: 0;
+}
